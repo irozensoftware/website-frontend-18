@@ -1,7 +1,7 @@
 @import "tailwindcss";
 /* --color-primary-base: #064c50; */
 @theme inline {
-  --color-primary-base: #ff800d;
+  --color-primary-base: #ff6600;
   --color-primary-muted: #ff820d2d;
   --color-black-base: #242424;
   --color-black-muted: #7A7A7A;
